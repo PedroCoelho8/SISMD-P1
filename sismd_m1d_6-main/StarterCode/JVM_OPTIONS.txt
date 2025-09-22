@@ -1,0 +1,21 @@
+1. Run -> Edit Configurations...
+
+2. Choose WordsCountGarbageCollector on the left
+
+3. Modify Options -> Add VM options
+
+4. Insert in "VM options":
+
+ -XX:+DisableExplicitGC
+
+ OU
+
+ -XX:+UseG1GC
+
+ OU
+
+ -XX:+UseParallelGC
+
+ OU
+
+ -XX:+UseSerialGC

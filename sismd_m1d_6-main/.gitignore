@@ -1,0 +1,13 @@
+/out/
+
+/files/
+
+/StarterCode/application.properties
+
+.idea/
+*.iml
+*.iws
+
+*.log
+
+.DS_Store
